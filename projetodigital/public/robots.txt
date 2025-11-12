@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /treinamento-10k-instagram
+
+Sitemap: https://example.com/sitemap.xml
